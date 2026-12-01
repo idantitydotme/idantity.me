@@ -44,7 +44,7 @@
     "check": "pnpm audit && cf workers types && vp check --fix"
   },
   "dependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-beta.v.11",
+    "@cloudflare/vite-plugin": "2.0.0-rc.7",
     "@rimelight/cms": "0.0.54",
     "@rimelight/i18n": "0.1.23",
     "@rimelight/security": "0.0.55",
