@@ -15,3 +15,6 @@ permissions:
     skills: true
   solid-js:
     skills: true
+overrides:
+  # Vulnerability Fixes
+  ws: ">=8.23.0"
